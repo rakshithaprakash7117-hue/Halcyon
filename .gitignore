@@ -1,0 +1,45 @@
+# Python environment and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Editor and macOS files
+.idea/
+.vscode/
+.DS_Store
+
+# Private databases and backups
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+halcyon.before_upgrade.*
+backups/
+
+# Face templates and private photos
+face_templates/
+*.npy
+*.npz
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.heic
+
+# Secrets and encryption keys
+.env
+.env.*
+*.pem
+*.key
+
+# Old experiments and downloaded bundles
+experiments/
+Halcyon_Update/
+*.zip
+
+# Model binaries downloaded separately
+models/
+*.onnx

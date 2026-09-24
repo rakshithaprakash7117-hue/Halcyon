@@ -1,0 +1,5 @@
+argon2-cffi>=25.1,<26
+cryptography>=46,<52
+numpy>=2.3,<3
+opencv-python>=4.10,<6
+Pillow>=11.3,<13
